@@ -9,8 +9,8 @@ android {
         applicationId = "com.operit.webviewapp"
         minSdk = 24
         targetSdk = 34
-        versionCode = 416
-        versionName = "4.1.6"
+        versionCode = 433
+        versionName = "4.3.3"
     }
     buildTypes {
         release {

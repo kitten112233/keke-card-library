@@ -8,13 +8,13 @@ Android 角色卡与个人资源管理工具，支持分类整理、备份及 Si
 
 ## 📥 下载与安装
 
-### 👉 [点击下载安卓安装包]
+### 👉 [点击下载安卓安装包](https://github.com/kitten112233/keke-card-library/releases/download/v4.3.3/Kaku-4.3.3.apk)
 
 **想安装卡库？点击上方下载链接即可，不需要下载源码，也不需要自己编译。**
 
-[查看更新说明与下载页面](https://github.com/kitten112233/keke-card-library/releases/tag/v4.1.5) · [查看全部发布版本](https://github.com/kitten112233/keke-card-library/releases)
+[查看更新说明与下载页面](https://github.com/kitten112233/keke-card-library/releases/tag/v4.3.3) · [查看全部发布版本](https://github.com/kitten112233/keke-card-library/releases)
 
-> 适用于 Android 7.0 及以上。已通过发行构建、签名和公开下载文件校验；覆盖安装、数据保留及应用内更新全流程仍待手机实测。
+> 适用于 Android 7.0 及以上。已核对 APK 签名及文件校验值；覆盖安装、数据保留及应用内更新全流程仍待手机实测。
 
 1. 点击上方“下载安卓安装包”，下载最新版。
 2. 下载完成后，打开 APK，按手机提示安装；首次可能需要允许浏览器或文件管理器安装应用。
